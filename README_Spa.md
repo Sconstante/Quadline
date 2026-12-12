@@ -1,4 +1,7 @@
 # Quadline
+
+> 👥 Proyecto en equipo de la Universidad del Norte, hecho con [salo368](https://github.com/salo368).
+
 Juego de connect 4 hecho en Java
 
 Quadline es un proyecto que permite jugar y visualizar el juego de connect 4 utilizando una cuadrícula. Este proyecto está desarrollado en Java con Java Swing y cuenta con una interfaz interactiva para que los jugadores seleccionen celdas y conecten sus fichas. El objetivo del juego es conectar cuatro fichas del mismo color en línea recta, ya sea horizontalmente, verticalmente o en diagonal. El proyecto implementa la lógica del juego y proporciona una experiencia suave y divertida.
@@ -28,7 +31,7 @@ Aquí tienes algunas imágenes que ilustran la interfaz y el juego en acción:
 
 ## Cómo Utilizarlo
 
-1. Clona este repositorio: `git clone https://github.com/salo368/Quadline.git`
+1. Clona este repositorio: `git clone https://github.com/Sconstante/Quadline.git`
 2. Abre el proyecto en tu entorno de desarrollo de Java preferido, como NetBeans.
 3. Ejecuta la clase principal del juego, que contiene el método `main`.
 4. Se abrirá una ventana de juego con la pantalla de inicio.

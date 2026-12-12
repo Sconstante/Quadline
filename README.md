@@ -1,5 +1,7 @@
 # Quadline
-<a href="https://github.com/salo368/Quadline/blob/main/README_Spa.md">(Versión español)</a>
+<a href="README_Spa.md">(Versión español)</a>
+
+> 👥 Team project from Universidad del Norte, built with [salo368](https://github.com/salo368).
 
 Connect four game made in Java
 
@@ -30,7 +32,7 @@ Here are some visuals that illustrate the interface and game in action:
 
 ## How to Use
 
-1. Clone this repository: `git clone https://github.com/salo368/Quadline.git`
+1. Clone this repository: `git clone https://github.com/Sconstante/Quadline.git`
 2. Open the project in your preferred Java development environment, such as NetBeans.
 3. Run the main class of the game, which contains the `main` method.
 4. A game window will open with the start screen.
